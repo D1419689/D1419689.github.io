@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神諭之輪 | 每日運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts 引入現代字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 動態星空背景 -->
+    <div class="stars" id="stars"></div>
+    
+    <div class="container">
+        <!-- 首頁區塊 -->
+        <main class="view-section active" id="home-view">
+            <div class="crystal-ball"></div>
+            <h1 class="title">神諭之輪</h1>
+            <p class="subtitle">傾聽星辰的低語，揭開你今日的命運指引</p>
+            <button class="btn btn-primary" id="start-btn">
+                <span class="btn-text">觸摸水晶球，抽取命運</span>
+                <span class="btn-sparkle">✨</span>
+            </button>
+        </main>
+
+        <!-- 載入動畫區塊 -->
+        <section class="view-section" id="loading-view">
+            <div class="magic-circle"></div>
+            <p class="loading-text">正在與宇宙能量共鳴...</p>
+        </section>
+
+        <!-- 結果區塊 -->
+        <section class="view-section" id="result-view">
+            <div class="result-card">
+                <div class="result-header">
+                    <h2 class="result-type" id="res-type">運勢</h2>
+                    <p class="result-desc" id="res-desc">簡介</p>
+                </div>
+                
+                <div class="aspects-grid">
+                    <div class="aspect-item">
+                        <div class="aspect-icon">💼</div>
+                        <h3 class="aspect-title">工作</h3>
+                        <p class="aspect-text" id="res-work">工作說明</p>
+                    </div>
+                    <div class="aspect-item">
+                        <div class="aspect-icon">📚</div>
+                        <h3 class="aspect-title">學業</h3>
+                        <p class="aspect-text" id="res-study">學業說明</p>
+                    </div>
+                    <div class="aspect-item">
+                        <div class="aspect-icon">❤️</div>
+                        <h3 class="aspect-title">愛情</h3>
+                        <p class="aspect-text" id="res-love">愛情說明</p>
+                    </div>
+                    <div class="aspect-item">
+                        <div class="aspect-icon">💰</div>
+                        <h3 class="aspect-title">金錢</h3>
+                        <p class="aspect-text" id="res-money">金錢說明</p>
+                    </div>
+                </div>
+
+                <div class="result-footer">
+                    <p class="conclusion-text" id="res-conclusion">結語</p>
+                </div>
+            </div>
+            
+            <button class="btn btn-secondary" id="retry-btn">
+                <span>重新占卜</span>
+                <span>↺</span>
+            </button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
